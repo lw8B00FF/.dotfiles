@@ -1,0 +1,95 @@
+window#waybar {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 16px;
+    background-color: rgba(26, 19, 19, 0.8);
+    color: #e0c6c6;
+    border-bottom: 2px solid rgba(247, 118, 142, 0.3);
+    min-height: 0;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    color: #e0c6c6;
+}
+
+#workspaces button.active {
+    color: #f7768e;
+    border-bottom: 2px solid #f7768e;
+}
+
+#workspaces button.urgent {
+    color: #f7768e;
+}
+
+#window {
+    padding: 0 10px;
+    color: #e0c6c6;
+}
+
+#pulseaudio {
+    padding: 0 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(247, 118, 142, 0.15);
+}
+
+#pulseaudio.muted {
+    color: rgba(224, 198, 198, 0.4);
+}
+
+#backlight {
+    padding: 0 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(247, 118, 142, 0.15);
+}
+
+#battery {
+    padding: 0 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(247, 118, 142, 0.15);
+}
+
+#battery.charging,
+#battery.plugged {
+    color: #f7768e;
+}
+
+@keyframes blink {
+    to {
+        background-color: rgba(247, 118, 142, 0.3);
+        color: #e0c6c6;
+    }
+}
+
+#battery.critical:not(.charging) {
+    background-color: rgba(247, 118, 142, 0.2);
+    color: #f7768e;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#clock {
+    margin-left: 10px;
+    padding: 0 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(247, 118, 142, 0.15);
+}
+
+#window {
+    padding: 0 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(247, 118, 142, 0.15);
+}
+
+tooltip {
+    background-color: rgba(26, 19, 19, 0.95);
+    border: 1px solid rgba(247, 118, 142, 0.3);
+    border-radius: 8px;
+    padding: 8px;
+}
+
+tooltip label {
+    color: #e0c6c6;
+}

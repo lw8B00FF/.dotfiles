@@ -39,15 +39,15 @@ family = "Mononoki"
 style = "Regular"
 
 [font.bold]
-family = ""
+family = "Mononoki"
 style = "Bold"
 
 [font.italic]
-family = ""
+family = "Mononoki"
 style = "Italic"
 
 [font.bold_italic]
-family = ""
+family = "Mononoki"
 style = "Bold Italic"
 
 [window]
