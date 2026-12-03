@@ -1,0 +1,55 @@
+[colors.bright]
+black = "#666666"
+blue = "#0000ff"
+cyan = "#00ffff"
+green = "#00ff00"
+magenta = "#ff00ff"
+red = "#ff0000"
+white = "#ffffff"
+yellow = "#ffff00"
+
+[colors.cursor]
+cursor = "#bbbbbb"
+text = "#000000"
+
+[colors.normal]
+black = "#000000"
+blue = "#0d73cc"
+cyan = "#0dcdcd"
+green = "#19cb00"
+magenta = "#cb1ed1"
+red = "#cc0403"
+white = "#dddddd"
+yellow = "#cecb00"
+
+[colors.primary]
+background = "#000000"
+foreground = "#ff0000"
+
+[colors.selection]
+background = "#fffacd"
+text = "#000000"
+
+[font]
+size = 9.0
+builtin_box_drawing = false
+
+[font.normal]
+family = "Mononoki"
+style = "Regular"
+
+[font.bold]
+family = ""
+style = "Bold"
+
+[font.italic]
+family = ""
+style = "Italic"
+
+[font.bold_italic]
+family = ""
+style = "Bold Italic"
+
+[window]
+opacity = 0.85
+blur = true
